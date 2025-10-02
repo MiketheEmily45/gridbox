@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-column-gap: 70%;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #2a293a;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 24px;
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+.menu-superior {
+    list-style: none;
+    display: grid;
+    grid-auto-flow: column;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 24px;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+.menu-superior li {
+    margin: 0 15px;
+}:any-link {
+    text-decoration: none;
+    font-family: sans-serif;
+    color: white;
+}
+
+footer {
+    display: grid;
+    align-items: center;
+    text-align: center;
+    padding: 10px 20px;
+    background-color: #2a293a;
+    border-bottom: 1px solid #ddd;
+}
+footer p {
+    color: white;
+    font-size: 24px;
+    font-family: sans-serif;
+    margin: auto;
+}
+main {
+    display: grid;
+    grid-template-columns: 15% 70% 13%;
+    gap: 20px;
+    padding: 20px;
+    height: 800px;
+    grid-auto-flow: column;
+}
+.menu-lateral {
+    background-color: #373357;
+    padding: 20px;
+    height: 100%;
+    align-items: start;
+    color: white;
+}
+section {
+    background-color: #f4f4f4;
+    padding: 20px;
+    height: 100%;
+    display: grid;
+    grid-template-rows: 5% 2% 10%;
+    gap: 10px;
+}
+.cards {
+    display: grid;
+    gap: 20px;
+    grid-auto-flow: column;
+}
+.card {
+    background-color: rgb(79, 134, 216);
+    border-radius: 5px;
+    color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+
+.publicidade {
+    height: 100%;
+    display: grid;
+    gap: 10px;
+}
+.ad {
+    background-color: rgb(221, 58, 58);
+    border-radius: 5px;
+    color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
